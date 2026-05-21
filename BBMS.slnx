@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/bloodbank.db/" />
+  <Folder Name="/Solution Items/">
+    <File Path="BloodBank.db" />
+  </Folder>
+  <Project Path="BBMS.csproj" Id="001deee1-bf4f-40b6-8da3-349cca5cea3a" />
+</Solution>
